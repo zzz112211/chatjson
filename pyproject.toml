@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=58"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatjson"
+version = "0.1.0"
+description = "ChatJSON to Markdown converter with GUI and CLI entry points."
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+dependencies = []
+
+[project.scripts]
+chatjson-gui = "chatjson2md_v8_6_gui:main"
+chatjson-cli = "chatjson2md_v8_6_patched:main"
+
+[tool.setuptools]
+py-modules = ["chatjson2md_v8_6_gui", "chatjson2md_v8_6_patched"]
